@@ -17,11 +17,11 @@
 - [x] Create the initial Kotlin/Compose Android project scaffold (Gradle build and device install still unverified).
 - [ ] Add Gradle wrapper and reproducible build configuration.
 - [ ] Add basic navigation and persistent settings.
-- [ ] Add tests for EQ math, gain staging, and preset serialization (initial gain-math tests added; execution pending).
+- [ ] Add tests for EQ math, gain staging, and preset serialization (gain-math and peaking-biquad tests added; execution pending).
 
 ## 3. Audio engine
 - [ ] Implement graphic EQ.
-- [ ] Implement parametric EQ if supported by the selected audio path.
+- [ ] Connect parametric EQ to a supported Android audio path (standalone biquad DSP primitive added; playback integration remains pending).
 - [ ] Add preamp and output headroom controls.
 - [ ] Add clipping and invalid-value safeguards.
 - [ ] Handle audio-effect lifecycle and failures safely.
