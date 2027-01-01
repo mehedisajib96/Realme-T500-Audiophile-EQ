@@ -3,7 +3,7 @@
 ## 0. Baseline
 - [x] Confirm repository exists and is writable through repository metadata.
 - [x] Commit project scope and evidence policy.
-- [ ] Record verified official device specifications and sources.
+- [x] Record verified official device specifications and sources in docs/TECHNICAL-VALIDATION.md.
 - [x] Verify Android 15 audio-effect API behavior and document session-routing limits (device-specific routing still needs hands-on testing).
 
 ## 1. Technical validation
@@ -14,10 +14,10 @@
 - [ ] Select minimum Android version based on API support.
 
 ## 2. Android foundation
-- [ ] Create a buildable Kotlin Android project.
+- [x] Create the initial Kotlin/Compose Android project scaffold (Gradle build and device install still unverified).
 - [ ] Add Gradle wrapper and reproducible build configuration.
 - [ ] Add basic navigation and persistent settings.
-- [ ] Add tests for EQ math, gain staging, and preset serialization.
+- [ ] Add tests for EQ math, gain staging, and preset serialization (initial gain-math tests added; execution pending).
 
 ## 3. Audio engine
 - [ ] Implement graphic EQ.
