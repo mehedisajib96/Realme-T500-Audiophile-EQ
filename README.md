@@ -4,9 +4,9 @@ An Android equalizer project focused on the **Realme Buds T500 Pro**, targeting 
 
 ## Project status
 
-**Stage:** Planning and technical validation
+**Stage:** Android scaffold plus standalone DSP-core development
 
-The repository is initialized. The Android application scaffold and audio-processing implementation have not yet been added.
+The Kotlin/Compose scaffold, EQ gain-staging helpers, and a standalone RBJ peaking-biquad sample processor are committed. The DSP primitive is not yet connected to Android playback. No successful Gradle build, unit-test run, APK, or device test has been verified.
 
 ## Product goals
 
