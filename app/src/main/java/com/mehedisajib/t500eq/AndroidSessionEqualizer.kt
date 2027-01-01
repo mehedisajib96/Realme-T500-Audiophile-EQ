@@ -50,7 +50,7 @@ class AndroidSessionEqualizer {
         val upper = centers.indexOfFirst { it >= f }.let { if (it < 0) 9 else it }
         if (upper == 0) return gains[0].coerceIn(-12f, 12f)
         val lower = upper - 1
-        val position = ((ln(f) - ln(centers[lower])) / (ln(centers[upper]) - ln(centers[lower])).toFloat())
+        val position = ((ln(f) - ln(centers[lower])) / (ln(centers[upper]) - ln(centers[lower]))).toFloat()
         return (gains[lower] + (gains[upper] - gains[lower]) * position).coerceIn(-12f, 12f)
     }
 }
