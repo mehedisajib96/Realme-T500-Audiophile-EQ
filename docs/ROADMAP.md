@@ -2,12 +2,12 @@
 
 ## 0. Baseline
 - [x] Confirm repository exists and is writable through repository metadata.
-- [ ] Commit project scope and evidence policy.
+- [x] Commit project scope and evidence policy.
 - [ ] Record verified official device specifications and sources.
-- [ ] Verify Android 15 audio-effect APIs and device routing behavior.
+- [x] Verify Android 15 audio-effect API behavior and document session-routing limits (device-specific routing still needs hands-on testing).
 
 ## 1. Technical validation
-- [ ] Confirm exact Realme Buds T500 Pro model and firmware details.
+- [x] Confirm official model number (RMA2502), Bluetooth version, protocols, and listed codecs from the realme manual (user firmware still unknown).
 - [ ] Check for a trustworthy exact-model measurement or AutoEq profile.
 - [ ] Determine whether Android audio effects can attach to intended playback sessions on Redmi 15C.
 - [ ] Document behavior when other apps or the system own audio sessions.
